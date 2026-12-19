@@ -8,10 +8,10 @@
 #
 # Run it on Linux with Python 3.12, the image's platform.
 bleak==3.1.0
-pycryptodome==4.7.0
+pycryptodome==4.8.0
 protobuf==7.37.0
-platformdirs==4.14.10
-portalocker==4.4.2
+platformdirs==4.15.1
+portalocker==4.5.0
 httpx==0.29.0
 paho-mqtt==2.2.0
 # Imported by linux_worker.py and bluetooth_status.py themselves for BlueZ
